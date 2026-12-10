@@ -65,6 +65,9 @@ public class Address {
         return false;
     }
 
+    /**
+     * Sets postal code only if postal code is valid
+     */
     public void setPostalCode(String postalCode) {
         if (isPostalCodeValid(postalCode)) {
             this.postalCode = postalCode.toUpperCase();
