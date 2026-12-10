@@ -12,7 +12,7 @@ import lombok.ToString;
 @ToString
 @EqualsAndHashCode
 public class Department {
-    private String departmentId;
+    private final String departmentId;
     private String departmentName;
 
     @Getter
