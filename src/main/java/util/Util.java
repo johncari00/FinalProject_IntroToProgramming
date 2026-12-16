@@ -1,4 +1,4 @@
-package org.example;
+package util;
 
 /**
  * Class of Utility
