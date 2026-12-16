@@ -24,7 +24,7 @@ public class Department {
             this.departmentName = null;
         } else {
             this.departmentId = String.format("D%02d", nextId);
-            this.departmentName = departmentName;
+            this.departmentName = Util.toTitleCase(departmentName);
             nextId++;
         }
     }
