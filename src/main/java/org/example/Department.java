@@ -3,6 +3,7 @@ package org.example;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
 import lombok.ToString;
+import util.Util;
 
 /**
  * Class of Department
@@ -31,7 +32,6 @@ public class Department {
 
     /**
      * checks if the department name is a valid one
-     *
      * @param departmentName the given name
      * @return if the name is a valid name
      */
